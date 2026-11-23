@@ -22,6 +22,7 @@ There is no lint/test beyond `php -l`. `deploy.yml` uses `rsync -a --delete`: se
 | Param validation / size whitelists | `avatar/qq.php`, `avatar/qqg.php`, `tool/bing.php` |
 | Interface docs | `/www/project/Doc/tool/*.md` |
 | Deploy behavior | `.github/workflows/deploy.yml` |
+| Global rules | `~/.config/opencode/AGENTS.md` |
 
 ## Boundaries
 
@@ -42,4 +43,6 @@ There is no lint/test beyond `php -l`. `deploy.yml` uses `rsync -a --delete`: se
 - Touch `$_GET` directly, or interpolate a raw param into an upstream URL — whitelist/size-map first (`avatar/*.php`, `tool/bing.php`), otherwise SSRF/path injection.
 - Put anything but endpoints in this repo (no HTML beyond the `index.php` landing page); output before `require_once common.php` breaks the `OPTIONS` 204 preflight.
 
-General rules: `~/.config/opencode/AGENTS.md`.
+## Definition of done
+
+`php -l` clean on every changed file; endpoint behavior/param/response changes shipped with the matching `/www/project/Doc/tool/*.md` page; no raw upstream errors, stack traces or `phpinfo()` reachable from a client.
