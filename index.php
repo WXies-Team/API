@@ -10,7 +10,9 @@
     <meta name="description" content="We Quest On and On">
     <meta name="keywords" content="唯蟹Team, Xies' Group, Blog233, HoratioWeb, lujing, jack">
     <!-- favicon -->
-    <link rel="shortcut icon" href="//wxies.cn/favicon.ico">
+    <link rel="icon" href="https://www.wxies.cn/favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="https://www.wxies.cn/icon.svg">
+    <link rel="apple-touch-icon" href="https://www.wxies.cn/apple-touch-icon.png">
     <style>
       body,
       html {
@@ -33,8 +35,11 @@
       }
 
       .error-logo {
-        max-width: 200px;
+        width: 96px;
+        height: 96px;
         margin-bottom: 20px;
+        /* Apple 图标投影：纯黑、offset ≈ 尺寸 1%、blur ≈ 4%、alpha 30% */
+        filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.3));
       }
 
       .error-message {
@@ -53,7 +58,7 @@
 <body>
   <!-- Logo -->
   <div class="error-container">
-    <img class="error-logo" src="//wxies.cn/favicon.png" alt="Logo">
+    <img class="error-logo" src="https://www.wxies.cn/icon.svg" alt="唯蟹 Team">
     <div class="error-message">
       <p>WXies API</p>
       <p>将在 <span id="countdown">5</span> 秒后自动跳转到API文档</p>
