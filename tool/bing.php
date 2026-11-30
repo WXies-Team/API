@@ -76,15 +76,15 @@ if ($is_info) {
     $payload = [
         'code'    => 200,
         'message' => 'success',
-        'title'   => $cache_data['copyright'],
+        'title'   => ($cache_data['copyright'] ?? ''),
         'url'     => $imgurl,
-        'link'    => $cache_data['copyrightlink'],
-        'time'    => $cache_data['startdate'],
+        'link'    => ($cache_data['copyrightlink'] ?? ''),
+        'time'    => ($cache_data['startdate'] ?? ''),
         'data'    => [
-            'title' => $cache_data['copyright'],
+            'title' => ($cache_data['copyright'] ?? ''),
             'url'   => $imgurl,
-            'link'  => $cache_data['copyrightlink'],
-            'time'  => $cache_data['startdate'],
+            'link'  => ($cache_data['copyrightlink'] ?? ''),
+            'time'  => ($cache_data['startdate'] ?? ''),
         ],
     ];
 

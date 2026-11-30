@@ -4,7 +4,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/../common.php';
 
 // 获取参数
-$qq = get_param('qq', '');
+$qq = (string) get_param('qq', '');
 $s  = (string) get_param('s', '640');
 
 // 验证 QQ 号（5-12 位正整数）

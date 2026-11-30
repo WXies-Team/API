@@ -28,7 +28,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'OPTIONS') {
  * @param mixed $default 默认值
  * @return mixed
  */
-function get_param(string $key, $default = null) {
+function get_param(string $key, mixed $default = null): mixed {
     if (!isset($_GET[$key])) {
         return $default;
     }
@@ -151,7 +151,7 @@ function cache_dir(): string {
  * @param string $key 缓存键名
  * @return mixed|null 缓存未命中或过期返回 null
  */
-function cache_get(string $key) {
+function cache_get(string $key): mixed {
     $file = cache_dir() . '/' . md5($key) . '.json';
     if (!file_exists($file)) {
         return null;
@@ -184,7 +184,7 @@ function cache_get(string $key) {
  * @param int $ttl 有效期（秒），默认 2 小时
  * @return bool
  */
-function cache_set(string $key, $value, int $ttl = 7200): bool {
+function cache_set(string $key, mixed $value, int $ttl = 7200): bool {
     $file = cache_dir() . '/' . md5($key) . '.json';
     $expire = $ttl > 0 ? time() + $ttl : 0;
     $data = [

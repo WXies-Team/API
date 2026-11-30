@@ -1,6 +1,6 @@
 # AGENTS.md — WXies API
 
-Public API endpoints (api.horatio.cn): pure PHP 8, no framework, Composer or build. Three endpoints — QQ avatar, QQ group avatar, Bing wallpaper — 302-redirect or return JSON; `index.php` is the landing page. Push to `main` rsyncs to production with no test gate; `*.md` / `.github/**` changes do not trigger a deploy (use `workflow_dispatch`).
+Public API endpoints (api.horatio.cn): pure PHP 8.5, no framework, Composer or build. Three endpoints — QQ avatar, QQ group avatar, Bing wallpaper — 302-redirect or return JSON; `index.php` is the landing page. Push to `main` rsyncs to production with no test gate; `*.md` / `.github/**` changes do not trigger a deploy (use `workflow_dispatch`).
 
 The interface documentation lives in the Doc repo (`/www/project/Doc/tool/*.md`, deployed as doc.horatio.cn): changing endpoint behavior/params/response means updating the matching page there in the same batch.
 
