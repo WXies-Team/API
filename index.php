@@ -38,8 +38,8 @@
         width: 96px;
         height: 96px;
         margin-bottom: 20px;
-        /* Apple 图标投影：纯黑、offset ≈ 尺寸 1%、blur ≈ 4%、alpha 30% */
-        filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.3));
+        /* Apple 图标投影（96px → lg 档）：纯黑、offset≈1%、blur≈4–6%、alpha 30% */
+        filter: drop-shadow(0 2px 6px rgb(0 0 0 / 0.3));
       }
 
       .error-message {
